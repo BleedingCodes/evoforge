@@ -122,3 +122,7 @@ slow efficient organisms, or unstable dead ends.
 
 This is not intended as a biological model. It is a programmable experiment in
 emergence, optimization, and unintended behavior.
+
+## Built by MainbyteLabs
+Technical documentation and Python tooling for electronics labs and hardware teams — developed with AI, directed and tested by a working electronics technician.
+https://github.com/MR-MainbyteLabs
