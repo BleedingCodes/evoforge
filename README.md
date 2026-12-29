@@ -1,5 +1,7 @@
 # EvoForge
 
+# *DISCLOSURE: MADE WITH AI*
+
 EvoForge is an interactive artificial-life laboratory written in Python.
 
 It simulates a persistent 2D ecosystem where neural agents:
